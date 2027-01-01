@@ -58,3 +58,10 @@ username and password.
 **Next challenge:** [Bandit Level 0 → Level 1](https://overthewire.org/wargames/bandit/bandit1.html)
 
 **Official website:** [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
+<img width="624" height="562" alt="image" src="https://github.com/user-attachments/assets/b98c4d35-9c8d-4b00-a676-771e380f12a5" />
+<img width="624" height="449" alt="image" src="https://github.com/user-attachments/assets/8ef72315-f723-4f0d-88a2-5b09b83bd8b0" />
+<img width="624" height="474" alt="image" src="https://github.com/user-attachments/assets/33d362a7-4092-481e-84b4-b83356a1a48d" />
+<img width="624" height="198" alt="image" src="https://github.com/user-attachments/assets/792cbbf7-6fd8-45f7-bdd5-0b088fcbf75e" />
+
+
+
